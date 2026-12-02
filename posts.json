@@ -1,0 +1,617 @@
+[
+  {
+    "id": "2026-12-02-ccglass",
+    "title": "ccglass: เปิดดูว่า coding agent ส่งอะไรไปให้ model จริง ๆ",
+    "summary": "เห็น system prompt, tools, context และ cache ทุก turn ไม่ต้องลง cert ไม่ต้องแก้ client",
+    "category": "CLI",
+    "source": "GitHub: jianshuo/ccglass",
+    "date": "2026-12-02",
+    "url": "https://github.com/jianshuo/ccglass",
+    "image": "images/2026-12-02-ccglass.webp"
+  },
+  {
+    "id": "2026-12-01-plannotator",
+    "title": "Plannotator: รีวิว plan ของ agent แบบ markup ได้ แทนการพิมพ์ตอบใน terminal",
+    "summary": "เลิกพิมพ์ feedback ยาว ๆ ใน terminal comment ตรงจุด ส่งกลับ agent ได้ในคลิกเดียว",
+    "category": "CLI",
+    "source": "GitHub: backnotprop/plannotator",
+    "date": "2026-12-01",
+    "url": "https://github.com/backnotprop/plannotator",
+    "image": "images/2026-12-01-plannotator.webp"
+  },
+  {
+    "id": "2026-11-30-eval-view",
+    "title": "EvalView: agent พัง ทั้งที่ API ยังตอบ 200",
+    "summary": "บันทึกพฤติกรรม agent เป็น snapshot แล้ว diff ทั้ง tool trajectory จับ regression ที่ PR โดยไม่ต้องเขียน assertion",
+    "category": "CLI",
+    "source": "GitHub: hidai25/eval-view",
+    "date": "2026-11-30",
+    "url": "https://github.com/hidai25/eval-view",
+    "image": "images/2026-11-30-eval-view.webp"
+  },
+  {
+    "id": "2026-11-29-cook",
+    "title": "cook: เขียน loop ให้ Claude Code แทนการสั่งซ้ำเอง",
+    "summary": "review → gate → iterate วนจนผ่าน หรือแข่ง 3 สายใน worktree แล้ว pick สลับ agent ต่อ step ได้ ชน rate limit แล้วรอเอง",
+    "category": "CLI",
+    "source": "GitHub: rjcorwin/cook",
+    "date": "2026-11-29",
+    "url": "https://github.com/rjcorwin/cook",
+    "image": "images/2026-11-29-cook.webp"
+  },
+  {
+    "id": "2026-11-28-anchor",
+    "title": "Anchor: ให้ AI agent รู้ \"ทำไม\" ก่อนแก้โค้ด",
+    "summary": "ขุด PR history + โค้ดปัจจุบัน เป็น repo/org memory ในเครื่อง ตอบกลับพร้อมหลักฐานอ้าง PR ไม่มี telemetry",
+    "category": "CLI + MCP server",
+    "source": "GitHub: pratik7368patil/anchor",
+    "date": "2026-11-28",
+    "url": "https://github.com/pratik7368patil/anchor",
+    "image": "images/2026-11-28-anchor.webp"
+  },
+  {
+    "id": "2026-11-27-mysh",
+    "title": "mysh: ด่านสุดท้ายที่ mask ข้อมูลก่อนถึง AI agent",
+    "summary": "mask ที่ output ไม่ใช่ที่ prompt production + non-TTY ถูกปิดค่าดิบให้อัตโนมัติ",
+    "category": "CLI",
+    "source": "GitHub: atani/mysh",
+    "date": "2026-11-27",
+    "url": "https://github.com/atani/mysh"
+  },
+  {
+    "id": "2026-11-26-raindrop-workshop",
+    "title": "Raindrop Workshop: debugger ที่ agent ของคุณขาดมาตลอด",
+    "summary": "เห็นทุก token และ tool call สดๆ ในเครื่อง ให้ Claude Code อ่าน trace เขียน eval แล้วแก้ให้เอง",
+    "category": "CLI",
+    "source": "GitHub: raindrop-ai/workshop",
+    "date": "2026-11-26",
+    "url": "https://github.com/raindrop-ai/workshop"
+  },
+  {
+    "id": "2026-11-25-deer-workflow",
+    "title": "deer-workflow: ให้โค้ดคุม flow ให้ agent คิดเฉพาะจุดที่ต้องตัดสินใจ",
+    "summary": "parallel() / pipeline() คุมลำดับใน TypeScript branch ไหนพัง คืน null ไม่ล้มทั้ง workflow",
+    "category": "CLI",
+    "source": "GitHub: deerwork-ai/deer-workflow",
+    "date": "2026-11-25",
+    "url": "https://github.com/deerwork-ai/deer-workflow"
+  },
+  {
+    "id": "2026-11-24-s-gw",
+    "title": "s-gw: ให้ agent ใช้ credential ได้ โดยไม่ต้องเห็นมัน",
+    "summary": "agent เห็นแค่ handle คุณกด approve ทีละ action secret ถูก inject ในเครื่อง และ output ถูกล้างก่อนส่งกลับ",
+    "category": "CLI",
+    "source": "GitHub: sgateway/s-gw",
+    "date": "2026-11-24",
+    "url": "https://github.com/sgateway/s-gw"
+  },
+  {
+    "id": "2026-11-23-codealmanac",
+    "title": "CodeAlmanac: wiki ของ codebase ที่ให้ agent เขียนและดูแลเอง",
+    "summary": "ความรู้ที่โค้ดบอกไม่ได้ เก็บเป็น markdown ใน Git session จบแล้ว agent ก็ยังจำเหตุผลของระบบได้",
+    "category": "CLI",
+    "source": "GitHub: AlmanacCode/codealmanac",
+    "date": "2026-11-23",
+    "url": "https://github.com/AlmanacCode/codealmanac"
+  },
+  {
+    "id": "2026-11-22-figma-console-mcp",
+    "title": "Figma Console MCP: เปลี่ยน Figma เป็น design system API",
+    "summary": "agent อ่าน-เขียน Figma ได้ ทั้ง export token, import กลับ, เช็ก parity ต้องมี Figma Desktop + plugin และมี 130 tools ให้เลือกใช้ให้ดี",
+    "category": "Figma Desktop",
+    "source": "GitHub: southleft/figma-console-mcp",
+    "date": "2026-11-22",
+    "url": "https://github.com/southleft/figma-console-mcp"
+  },
+  {
+    "id": "2026-11-21-apm",
+    "title": "APM: จัดการ context ของ agent เหมือน dependency",
+    "summary": "ประกาศใน apm.yml ครั้งเดียว install ได้ทุก agent lockfile + audit กัน prompt แปลก ๆ แต่ยัง pre-1.0",
+    "category": "CLI",
+    "source": "GitHub: microsoft/apm",
+    "date": "2026-11-21",
+    "url": "https://github.com/microsoft/apm"
+  },
+  {
+    "id": "2026-11-20-codemachine",
+    "title": "CodeMachine: เขียน workflow ให้ agent ครั้งเดียว แล้วรันซ้ำได้ทุกโปรเจกต์",
+    "summary": "ครอบ Claude Code / Codex / Cursor ที่มีอยู่แล้ว ผสม engine ได้ต่อ step workflow รันยาวเป็นชั่วโมงได้ แต่ยัง v0.8 และต้องมี engine CLI ของตัวเองก่อน",
+    "category": "Node.js CLI",
+    "source": "GitHub: moazbuilds/CodeMachine-CLI",
+    "date": "2026-11-20",
+    "url": "https://github.com/moazbuilds/CodeMachine-CLI"
+  },
+  {
+    "id": "2026-11-19-open-design",
+    "title": "Open Design: เขียน brand ลง DESIGN.md ครั้งเดียว ให้ agent ทุกตัวจำได้ทุก session",
+    "summary": "agent ที่คุณมีอยู่แล้ว อ่าน DESIGN.md ทุกครั้งที่ render local-first, open source, ใช้ key ของตัวเอง",
+    "category": "no data",
+    "source": "GitHub: nexu-io/open-design",
+    "date": "2026-11-19",
+    "url": "https://github.com/nexu-io/open-design"
+  },
+  {
+    "id": "2026-11-18-gh-aw",
+    "title": "issue เด้งเข้ามาวันละ 30 อัน CI แดงทุกเช้า: จะเขียน YAML ไปดักทุกเคสไหวเหรอ ลอง GitHub Agentic Workflows ดู",
+    "summary": "agent รัน read-only ใน sandbox ส่วนเขียนออกผ่าน safe outputs ที่ถูกสแกนก่อน เสริม CI/CD ไม่ได้แทน และต้องดู cost กับ permissions ก่อนเปิดใช้",
+    "category": "gh extension",
+    "source": "GitHub: github/gh-aw",
+    "date": "2026-11-18",
+    "url": "https://github.com/github/gh-aw"
+  },
+  {
+    "id": "2026-11-17-understand-anything",
+    "title": "Understand-Anything: เปลี่ยน codebase 200,000 บรรทัดให้เป็นแผนที่ที่คลิกสำรวจได้",
+    "summary": "tree-sitter คุมโครงสร้าง LLM คุมความหมาย รันครั้งแรกกิน tokens เยอะ แต่รอบถัดไปวิเคราะห์เฉพาะไฟล์ที่เปลี่ยน",
+    "category": "Claude Code plugin",
+    "source": "GitHub: Egonex-AI/Understand-Anything",
+    "date": "2026-11-17",
+    "url": "https://github.com/Egonex-AI/Understand-Anything"
+  },
+  {
+    "id": "2026-11-16-onui",
+    "title": "onUI: ชี้ปัญหาบนหน้าจอจริง แล้วให้ agent อ่านเป็นข้อมูล ไม่ใช่เดาจากคำบรรยาย",
+    "summary": "คลิก element หรือลากกรอบ → ได้ selector + bounding box + intent ผ่าน MCP เก็บ local ทั้งหมด ไม่มี cloud แต่ช่วยได้เฉพาะปัญหาที่มองเห็นบนหน้าจอ",
+    "category": "Browser Extension",
+    "source": "GitHub: onllm-dev/onUI",
+    "date": "2026-11-16",
+    "url": "https://github.com/onllm-dev/onUI"
+  },
+  {
+    "id": "2026-11-16-stroq",
+    "title": "Stroq: firewall ที่ถามก่อนว่า agent ไปเอาคำสั่งนี้มาจากไหน",
+    "summary": "สแกนสิ่งที่ agent อ่าน ทำ taint แล้วตัดสิน allow / ask / deny ก่อนคำสั่งจะรัน โปรเจกต์ใหม่ ยังไม่ใช่ sandbox และ wire format ของหลาย agent ยัง \"inferred\"",
+    "category": "no data",
+    "source": "GitHub: AGGIB/Stroq",
+    "date": "2026-11-16",
+    "url": "https://github.com/AGGIB/Stroq"
+  },
+  {
+    "id": "2026-11-15-ctx",
+    "title": "ctx: git blame ที่ย้อนไปถึง agent ที่เขียนโค้ดบรรทัดนั้น",
+    "summary": "index history ของ Claude Code / Codex ในเครื่อง ค้นได้พร้อม citation ไม่ต้องมี hook ตัวเลขเป็นของทีมเขาเอง และ transcript ถูกเก็บแบบไม่ redact — ตรวจก่อนแชร์",
+    "category": "Rust CLI",
+    "source": "GitHub: ctxrs/ctx",
+    "date": "2026-11-15",
+    "url": "https://github.com/ctxrs/ctx"
+  },
+  {
+    "id": "2026-11-14-floorplan",
+    "title": "Floorplan: แผนที่ของ app ที่ agent เขียนให้ ที่ไม่มีใครเคยวาด",
+    "summary": "ให้ Claude Code / Codex อ่าน codebase แล้วตั้งชื่อทุก part เป็นภาษาคน ลากทุก connection มี Health check จับ key หลุดกับ endpoint ที่ไม่มี login — แต่เป็นการ check ไม่ใช่ audit",
+    "category": "no data",
+    "source": "GitHub: haydenschmitty/floorplan",
+    "date": "2026-11-14",
+    "url": "https://github.com/haydenschmitty/floorplan"
+  },
+  {
+    "id": "2026-11-12-acpx",
+    "title": "acpx: ให้ agent คุยกับ agent ผ่าน protocol ไม่ต้องอ่านหน้าจอ",
+    "summary": "session เก็บเป็น JSON ต่อ repo ส่งต่อคิวผ่าน queue owner และ resume หลัง crash ได้ สลับ Claude Code / Codex / Gemini CLI ด้วยคำสั่งหน้าตาเดียวกัน",
+    "category": "Node.js CLI",
+    "source": "GitHub: openclaw/acpx",
+    "date": "2026-11-12",
+    "url": "https://github.com/openclaw/acpx"
+  },
+  {
+    "id": "2026-11-11-figwright",
+    "title": "Figwright: ให้ agent เขียนโค้ดจาก Figma ด้วย component ของคุณเอง",
+    "summary": "อ่านดีไซน์แล้ว reuse component, token, icon ที่มีอยู่ใน repo เขียนกลับเข้า Figma ได้ด้วย รันในเครื่อง ใช้ Figma free tier ได้",
+    "category": "no data",
+    "source": "GitHub: awdr74100/figwright",
+    "date": "2026-11-11",
+    "url": "https://github.com/awdr74100/figwright"
+  },
+  {
+    "id": "2026-11-10-agentmon-live",
+    "title": "AgentMon Live: จับ \"เสร็จแล้ว\" ปลอมของ agent ก่อนมันหยุด",
+    "summary": "เช็ก test, todo, subagent จาก log จริงก่อน Claude stop ส่งงานกลับให้ทำต่อ แต่ส่งกลับแค่ครั้งเดียว ไม่ใช่ตัวรับประกันว่าโค้ดถูก",
+    "category": "no data",
+    "source": "GitHub: codenotary/agentmon-live",
+    "date": "2026-11-10",
+    "url": "https://github.com/codenotary/agentmon-live"
+  },
+  {
+    "id": "2026-11-09-figma-map",
+    "title": "figma-map: ให้ AI จับคู่ Figma กับ component จริงแค่ครั้งเดียว",
+    "summary": "AI รันครั้งเดียวใน bind ที่เหลือเป็น deterministic - binding.yaml รีวิวได้ และ reconcile วัดเป็นตัวเลข is/should",
+    "category": "Go CLI",
+    "source": "GitHub: KirillBaranov/figma-map",
+    "date": "2026-11-09",
+    "url": "https://github.com/KirillBaranov/figma-map"
+  },
+  {
+    "id": "2026-11-08-paperclip",
+    "title": "Paperclip: เปลี่ยน agent ที่รันกระจัดกระจายให้เป็น \"บริษัท\" ที่มี ticket, budget และคนอนุมัติ",
+    "summary": "สั่งงานเป็น task ไม่ใช่ prompt กระจัดกระจาย ตั้ง budget hard stop และ approval ก่อนงานจะเสร็จ",
+    "category": "no data",
+    "source": "GitHub: paperclipai/paperclip",
+    "date": "2026-11-08",
+    "url": "https://github.com/paperclipai/paperclip"
+  },
+  {
+    "id": "2026-11-07-flowtrace",
+    "title": "Flowtrace: ให้ agent ทำงานเป็น step ที่ตรวจได้ ไม่ใช่ chat ยาวๆ ที่หายไปหลังปิด tab",
+    "summary": "ทุก step เขียน output เป็น file และทุก write คือ 1 git commit แก้ step เดียว รันซ้ำเฉพาะที่ต่อกัน ที่เหลือไม่ถูกแตะ",
+    "category": "CLI",
+    "source": "GitHub: AIScientists-Dev/Flowtrace",
+    "date": "2026-11-07",
+    "url": "https://github.com/AIScientists-Dev/Flowtrace"
+  },
+  {
+    "id": "2026-11-06-agent-desktop",
+    "title": "agent-desktop: ให้ agent ใช้แอป desktop ผ่าน accessibility tree ไม่ต้องเดาจากภาพ",
+    "summary": "snapshot เป็น JSON ทุกปุ่มมี ref ให้กดตรง ๆ ref หมดอายุก็ตอบ STALE_REF ไม่กดมั่ว",
+    "category": "CLI",
+    "source": "GitHub: vercel-labs/agent-desktop",
+    "date": "2026-11-06",
+    "url": "https://github.com/vercel-labs/agent-desktop"
+  },
+  {
+    "id": "2026-11-05-chrome-devtools-mcp",
+    "title": "chrome-devtools-mcp: ให้ agent เปิด DevTools ดูหน้าเว็บเองได้",
+    "summary": "agent อ่าน console, network, trace จาก Chrome จริง ไม่ต้องคอย copy log แปะ prompt ให้อีกต่อไป",
+    "category": "MCP Server",
+    "source": "GitHub: ChromeDevTools/chrome-devtools-mcp",
+    "date": "2026-11-05",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "id": "2026-11-04-serena",
+    "title": "Serena: ให้ agent มองโค้ดเป็น symbol ไม่ใช่เลขบรรทัด",
+    "summary": "เสียบเป็น MCP ให้ agent ใช้ความสามารถระดับ IDE เจาะ symbol ได้ตรง แต่ฟีเจอร์เต็มต้องใช้ JetBrains plugin แบบเสียเงิน",
+    "category": "MCP Server",
+    "source": "GitHub: oraios/serena",
+    "date": "2026-11-04",
+    "url": "https://github.com/oraios/serena"
+  },
+  {
+    "id": "2026-11-03-lightpanda",
+    "title": "Lightpanda: headless browser ที่ไม่แบก Chrome มาด้วย",
+    "summary": "เขียนใหม่ด้วย Zig ตัดทิ้ง rendering รัน JS ได้ ใช้ RAM น้อยลงราว 16 เท่า Puppeteer เดิมแค่เปลี่ยน endpoint — แต่ screenshot จริงต้องใช้ Chrome",
+    "category": "no data",
+    "source": "GitHub: lightpanda-io/browser",
+    "date": "2026-11-03",
+    "url": "https://github.com/lightpanda-io/browser"
+  },
+  {
+    "id": "2026-11-02-cmux",
+    "title": "cmux: terminal ที่บอกว่า agent ตัวไหนรอคุณอยู่",
+    "summary": "เห็น branch, PR, port และ notification ล่าสุดของทุก agent ใน sidebar เดียว native macOS ใช้ ghostty config เดิม ติดตั้งด้วย brew ได้เลย",
+    "category": "no data",
+    "source": "GitHub: manaflow-ai/cmux",
+    "date": "2026-11-02",
+    "url": "https://github.com/manaflow-ai/cmux"
+  },
+  {
+    "id": "2026-11-01-thinkrail",
+    "title": "ThinkRail: agent หลายตัว วิ่งคนละ worktree จำ intent ไว้ใน SPEC.md",
+    "summary": "แยกงาน agent ด้วย git worktree ไม่ชนกัน ไม่ชนโค้ดเรา เก็บเหตุผลไว้ใน spec ในรีโป ไม่หายไปกับ session",
+    "category": "Desktop + CLI",
+    "source": "GitHub: JetBrains/thinkrail",
+    "date": "2026-11-01",
+    "url": "https://github.com/JetBrains/thinkrail"
+  },
+  {
+    "id": "2026-10-31-onlook",
+    "title": "Onlook: แก้ UI บน DOM จริง แล้วให้มันไปแก้ไฟล์ .tsx ให้เอง",
+    "summary": "คลิก ลาก ปรับ Tailwind บน app จริง instrument โค้ดให้ทุก element รู้ว่าตัวเองอยู่บรรทัดไหน",
+    "category": "no data",
+    "source": "GitHub: onlook-dev/onlook",
+    "date": "2026-10-31",
+    "url": "https://github.com/onlook-dev/onlook"
+  },
+  {
+    "id": "2026-10-30-openshell",
+    "title": "OpenShell: ให้ agent ทำงานได้เต็มที่ โดยไม่ต้องแจก key ให้มัน",
+    "summary": "kernel บังคับ policy ทุกไฟล์ ทุก syscall ทุก connection credential ไปถึงแค่ endpoint ที่คุณอนุมัติ",
+    "category": "no data",
+    "source": "GitHub: NVIDIA/OpenShell",
+    "date": "2026-10-30",
+    "url": "https://github.com/NVIDIA/OpenShell"
+  },
+  {
+    "id": "2026-10-29-e2e",
+    "title": "ปัญหาใหญ่ของ E2E test คือ selector พังทุกครั้งที่ UI ขยับนิดเดียว",
+    "summary": "agent จำ action ไว้แล้ว replay จนกว่า UI จะเปลี่ยน ยัง pre-1.0 และ agent step ต้องมี model",
+    "category": "no data",
+    "source": "GitHub: tester-army/e2e",
+    "date": "2026-10-29",
+    "url": "https://github.com/tester-army/e2e"
+  },
+  {
+    "id": "2026-10-28-headroom",
+    "title": "tool output ที่ไม่มีใครอ่านกิน context ไปเยอะ: Headroom บีบมันก่อนถึง LLM",
+    "summary": "บีบ log/JSON/code ในเครื่อง บรรทัด FATAL ยังรอดทุก byte ดู tokens ที่ประหยัดจริงด้วย headroom perf แต่ตัวเลขขึ้นกับเนื้องาน",
+    "category": "no data",
+    "source": "GitHub: headroomlabs-ai/headroom",
+    "date": "2026-10-28",
+    "url": "https://github.com/headroomlabs-ai/headroom"
+  },
+  {
+    "id": "2026-10-27-git-ai",
+    "title": "git-ai: `git blame` ที่บอกว่าบรรทัดนี้ใครเขียน: คน หรือ agent",
+    "summary": "agent รายงานเอง ไม่เดา เก็บเป็น Git Notes รอด rebase / squash / cherry-pick ไม่ต้องมี server",
+    "category": "Git extension",
+    "source": "GitHub: git-ai-project/git-ai",
+    "date": "2026-10-27",
+    "url": "https://github.com/git-ai-project/git-ai"
+  },
+  {
+    "id": "2026-10-26-repomix",
+    "title": "Repomix: แพ็กทั้ง repo เป็นไฟล์เดียวที่ AI อ่านรู้เรื่อง",
+    "summary": "คำสั่งเดียว ได้ไฟล์เดียวพร้อมนับ token ตัด secret และบีบโค้ดด้วย Tree-sitter ก่อนส่งให้ AI",
+    "category": "Node.js CLI",
+    "source": "GitHub: yamadashy/repomix",
+    "date": "2026-10-26",
+    "url": "https://github.com/yamadashy/repomix"
+  },
+  {
+    "id": "2026-10-25-coucou",
+    "title": "Coucou: approve agent จาก notch ได้เลย ไม่ต้องนั่งเฝ้า terminal",
+    "summary": "hook ต่อเข้า Claude Code ผ่าน Unix socket ให้การกด Allow คือคำตอบจริง รองรับ Claude Code, Codex, Cursor, Gemini CLI ในแอปเดียว",
+    "category": "no data",
+    "source": "GitHub: Louis-CFM/coucou",
+    "date": "2026-10-25",
+    "url": "https://github.com/Louis-CFM/coucou"
+  },
+  {
+    "id": "2026-10-24-agent-browser",
+    "title": "agent-browser: ให้ agent เปิดเว็บดูเองก่อนบอกว่า \"เสร็จแล้ว\"",
+    "summary": "snapshot สั้น ๆ + ref (@e1, @e2) แทน DOM ทั้งหน้า Rust CLI ตัวเดียว ต่อ Chrome ผ่าน CDP ไม่ต้อง Playwright",
+    "category": "Rust CLI",
+    "source": "GitHub: vercel-labs/agent-browser",
+    "date": "2026-10-24",
+    "url": "https://github.com/vercel-labs/agent-browser"
+  },
+  {
+    "id": "2026-10-23-ponytail",
+    "title": "Ponytail: ให้ coding agent \"ขี้เกียจ\" อย่างมีวินัย เขียนโค้ดน้อยลงครึ่งนึง",
+    "summary": "ไล่บันได 7 ขั้นก่อนเขียน: reuse → stdlib → native → บรรทัดเดียว validation, security, a11y ไม่โดนตัด — Lazy, not negligent",
+    "category": "no data",
+    "source": "GitHub: DietrichGebert/ponytail",
+    "date": "2026-10-23",
+    "url": "https://github.com/DietrichGebert/ponytail"
+  },
+  {
+    "id": "2026-10-22-superpowers",
+    "title": "Superpowers: ให้ coding agent คิดก่อนเขียน ไม่ใช่เขียนก่อนค่อยคิด",
+    "summary": "บังคับ workflow ถามก่อน วางแผนก่อน เขียน test ก่อน 14 skills ใช้ได้กับ Claude Code, Codex, Cursor และอื่นๆ",
+    "category": "no data",
+    "source": "GitHub: obra/superpowers",
+    "date": "2026-10-22",
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "id": "2026-10-21-cli-anything",
+    "title": "CLI-Anything: เปลี่ยนโปรแกรม GUI ให้ agent สั่งผ่าน CLI ได้",
+    "summary": "สร้าง CLI + --json + SKILL.md ให้ซอฟต์แวร์ใดก็ได้ ด้วย pipeline 7 phase ต้องลงโปรแกรมต้นทางเอง และบาง agent ยัง experimental",
+    "category": "Python CLI",
+    "source": "GitHub: HKUDS/CLI-Anything",
+    "date": "2026-10-21",
+    "url": "https://github.com/HKUDS/CLI-Anything"
+  },
+  {
+    "id": "2026-10-20-magpie",
+    "title": "magpie: ใช้ model ไหนกับ coding agent ตัวไหนก็ได้ จากที่เดียว",
+    "summary": "เลือก model ต่อ agent จากที่เดียว ไม่ต้องไล่แก้ env quota หมดก็ย้ายไป account/model อื่นให้เอง",
+    "category": "no data",
+    "source": "GitHub: yetone/magpie",
+    "date": "2026-10-20",
+    "url": "https://github.com/yetone/magpie"
+  },
+  {
+    "id": "2026-10-19-vercel-labs-skills",
+    "title": "skills: ลง skill ครั้งเดียว ใช้ได้ทุก agent",
+    "summary": "แก้ที่เดียว symlink ไปให้ทุก agent เหมือน npm สำหรับ SKILL.md ทั้ง add / update / remove",
+    "category": "npm CLI",
+    "source": "GitHub: vercel-labs/skills",
+    "date": "2026-10-19",
+    "url": "https://github.com/vercel-labs/skills"
+  },
+  {
+    "id": "2026-10-18-spec-kit",
+    "title": "GitHub Spec Kit: เลิกโยน prompt ยาวๆ ใส่ agent แล้วภาวนา",
+    "summary": "ทุกขั้นพ่น spec.md / plan.md / tasks.md ที่ review ได้ วน implement → converge จนโค้ดตรง spec ใช้ได้กับ agent หลายตัว",
+    "category": "Python CLI",
+    "source": "GitHub: github/spec-kit",
+    "date": "2026-10-18",
+    "url": "https://github.com/github/spec-kit"
+  },
+  {
+    "id": "2026-10-17-claude-squad",
+    "title": "ปัญหาของการรัน coding agent หลายตัวพร้อมกัน คือมันเหยียบไฟล์กันเอง",
+    "summary": "ใช้ tmux + git worktree แยก session ให้ไม่ชนกัน ดู diff ก่อนกด submit ได้ ใช้กับ Claude Code, Codex, Aider Footer: brew install claude-squad | github.com/smtg-ai/claude-squad",
+    "category": "no data",
+    "source": "GitHub: smtg-ai/claude-squad",
+    "date": "2026-10-17",
+    "url": "https://github.com/smtg-ai/claude-squad"
+  },
+  {
+    "id": "2026-10-16-agentsview",
+    "title": "ปัญหาใหญ่ของการใช้ coding agent หลายตัวคือ session ของคุณกระจัดกระจายอยู่ทั่วเครื่อง ค้นอะไรก็ไม่เจอ",
+    "summary": "รวม log กว่า 20 agent เป็น SQLite บนเครื่องคุณ ค้น message ได้ทันที เห็น token cost รายวัน Footer: brew install --cask agentsview | github.com/kenn-io/agentsview",
+    "category": "Go CLI",
+    "source": "GitHub: kenn-io/agentsview",
+    "date": "2026-10-16",
+    "url": "https://github.com/kenn-io/agentsview"
+  },
+  {
+    "id": "2026-10-15-beads",
+    "title": "ปัญหาใหญ่ของการให้ agent ทำงานยาว ๆ คือมันลืมว่าทำอะไรไปแล้ว และเหลืออะไรอีก",
+    "summary": "เปลี่ยน markdown plan เป็น dependency graph บน Dolt `bd ready` บอกว่างานไหนพร้อมทำ, `--claim` กันหยิบซ้ำ Footer: brew install beads | github.com/gastownhall/beads",
+    "category": "Go CLI",
+    "source": "GitHub: gastownhall/beads",
+    "date": "2026-10-15",
+    "url": "https://github.com/gastownhall/beads"
+  },
+  {
+    "id": "2026-10-14-hyperframes",
+    "title": "HyperFrames: เขียน HTML แล้วได้วิดีโอ MP4 กลับมา",
+    "summary": "ให้ agent ทำ demo / changelog video ได้โดยไม่ต้องใช้ editor composition เป็น HTML ธรรมดา review ใน git ได้ ไม่ต้องมี build step",
+    "category": "no data",
+    "source": "GitHub: heygen-com/hyperframes",
+    "date": "2026-10-14",
+    "url": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "id": "2026-10-13-superset",
+    "title": "Superset: รัน agent หลายตัวพร้อมกัน โดยไม่เหยียบไฟล์กัน",
+    "summary": "1 task = 1 git worktree + branch + terminal sidebar เดียวเห็นสถานะทุก agent พร้อม diff viewer",
+    "category": "no data",
+    "source": "GitHub: superset-sh/superset",
+    "date": "2026-10-13",
+    "url": "https://github.com/superset-sh/superset"
+  },
+  {
+    "id": "2026-10-12-entire-cli",
+    "title": "git blame บอกได้แค่ว่าใครกด commit แต่ไม่บอกว่า agent คิดอะไรอยู่: Entire CLI แก้ตรงนี้",
+    "summary": "เก็บ session เป็น git ref แยก ไม่แตะ history ของ branch resume ได้ ค้นได้ แต่ต้องตั้ง remote ก่อน push เพราะ redact เป็น best-effort",
+    "category": "no data",
+    "source": "GitHub: entireio/cli",
+    "date": "2026-10-12",
+    "url": "https://github.com/entireio/cli"
+  },
+  {
+    "id": "2026-10-12-open-code-review",
+    "title": "open-code-review: AI code review ที่ไม่ปล่อยให้ agent ข้ามไฟล์",
+    "summary": "โครง deterministic คุมไฟล์ รูล และตำแหน่ง comment / ใช้ token แค่ ~1/9 แต่ recall ต่ำกว่า agent ทั่วไป",
+    "category": "Go CLI",
+    "source": "GitHub: alibaba/open-code-review",
+    "date": "2026-10-12",
+    "url": "https://github.com/alibaba/open-code-review"
+  },
+  {
+    "id": "2026-10-11-openrig",
+    "title": "OpenRig: เลิกเปิด terminal 8 หน้าต่างแล้วจำไม่ได้ว่าตัวไหนทำอะไรอยู่",
+    "summary": "ประกาศทีมเป็น YAML แล้ว rig up Snapshot / restore ได้ ไม่หายตอน reboot",
+    "category": "no data",
+    "source": "GitHub: mvschwarz/openrig",
+    "date": "2026-10-11",
+    "url": "https://github.com/mvschwarz/openrig"
+  },
+  {
+    "id": "2026-10-11-openspec",
+    "title": "OpenSpec: เลิกให้ AI เดา requirement จาก chat history",
+    "summary": "requirement เป็น Markdown ใน repo ไม่ใช่ chat history ทำงานได้กับ AI tool 30+ ตัว ไม่ต้องเปลี่ยน IDE",
+    "category": "Node.js CLI",
+    "source": "GitHub: Fission-AI/OpenSpec",
+    "date": "2026-10-11",
+    "url": "https://github.com/Fission-AI/OpenSpec"
+  },
+  {
+    "id": "2026-10-11-worktrunk",
+    "title": "Worktrunk: git worktree ที่ไม่ต้องพิมพ์ชื่อ branch สามรอบ เพื่อรัน agent ขนานกัน",
+    "summary": "สลับ สร้าง ลบ worktree ด้วยชื่อ branch เดียว wt list เห็นสถานะทุก branch, wt merge จบในคำสั่งเดียว",
+    "category": "no data",
+    "source": "GitHub: max-sixty/worktrunk",
+    "date": "2026-10-11",
+    "url": "https://github.com/max-sixty/worktrunk"
+  },
+  {
+    "id": "2026-10-11-claude-mem",
+    "title": "เปิด session ใหม่ทีไร Claude Code ก็จำอะไรไม่ได้อีก: claude-mem แก้เรื่องนี้ตรงจุด",
+    "summary": "จด observation อัตโนมัติผ่าน 5 hooks เก็บใน SQLite + Chroma ดึงกลับแบบ 3 ชั้น จ่าย tokens เท่าที่ใช้จริง",
+    "category": "no data",
+    "source": "GitHub: thedotmack/claude-mem",
+    "date": "2026-10-11",
+    "url": "https://github.com/thedotmack/claude-mem"
+  },
+  {
+    "id": "2026-10-10-impeccable",
+    "title": "Impeccable: ให้ agent เขียน UI ที่ไม่หน้าตาเหมือน AI ทำ",
+    "summary": "59 กฎ deterministic จับ \"AI slop\" ได้โดยไม่เรียก LLM PRODUCT.md จำบริบท + hook ส่ง finding กลับให้ agent แก้เอง",
+    "category": "no data",
+    "source": "GitHub: pbakaus/impeccable",
+    "date": "2026-10-10",
+    "url": "https://github.com/pbakaus/impeccable"
+  },
+  {
+    "id": "2026-10-09-ccusage",
+    "title": "ccusage: เปิดบิล token ของ coding agent ดูว่าเงิน (กับ quota) หายไปไหน",
+    "summary": "อ่าน log ในเครื่อง ไม่ต้องตั้งค่าอะไร ดูรายวัน/session/5-hour window แต่ $ เป็นค่าประมาณ ไม่ใช่บิลจริง",
+    "category": "Node.js CLI",
+    "source": "GitHub: ccusage/ccusage",
+    "date": "2026-10-09",
+    "url": "https://github.com/ccusage/ccusage"
+  },
+  {
+    "id": "2026-10-09-context-mode",
+    "title": "Context-Mode: ตัดปัญหา context หายครึ่งชั่วโมงแรก ก่อน agent จะ \"ลืมว่าเพิ่งแก้ไฟล์ไหนไป\"",
+    "summary": "เก็บ raw output ไว้นอก context เหลือแค่ผลลัพธ์ที่ต้องใช้ Session จำงานต่อได้ แม้ compact ไปแล้ว",
+    "category": "no data",
+    "source": "GitHub: mksglu/context-mode",
+    "date": "2026-10-09",
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "id": "2026-10-07-agnix",
+    "title": "agnix: lint ไฟล์ CLAUDE.md / SKILL.md / MCP config ก่อนที่ agent จะเมินมันแบบเงียบ ๆ",
+    "summary": "457 rules ตรวจ CLAUDE.md, SKILL.md, MCP, hooks --fix แก้ให้ แต่บางข้อเป็นแค่คำแนะนำ ต้องดู diff เอง",
+    "category": "Rust CLI",
+    "source": "GitHub: agent-sh/agnix",
+    "date": "2026-10-07",
+    "url": "https://github.com/agent-sh/agnix"
+  },
+  {
+    "id": "2026-10-06-claude-replay",
+    "title": "claude-replay: เปลี่ยน session ของ agent ให้เป็นคลิปที่กด play ได้",
+    "summary": "อ่าน JSONL ที่มีอยู่แล้ว แปลงเป็น HTML ไฟล์เดียว redact secret อัตโนมัติ แต่ต้องเปิดตรวจก่อนแชร์",
+    "category": "Node.js CLI",
+    "source": "GitHub: es617/claude-replay",
+    "date": "2026-10-06",
+    "url": "https://github.com/es617/claude-replay"
+  },
+  {
+    "id": "2026-10-06-penpot-mcp",
+    "title": "Penpot MCP: ให้ agent อ่านและแก้ไฟล์ design จริง ๆ แทนการเดาจาก screenshot",
+    "summary": "ต่อ Claude/Cursor เข้า canvas ผ่าน plugin + execute_code ต้องเปิด tab ค้างไว้ และใช้ model เก่ง ๆ ถึงจะเวิร์ค",
+    "category": "no data",
+    "source": "GitHub: penpot/penpot",
+    "date": "2026-10-06",
+    "url": "https://github.com/penpot/penpot"
+  },
+  {
+    "id": "2026-10-06-worktrunk",
+    "title": "Worktrunk: ทำให้ git worktree ใช้ง่ายเท่า branch เพื่อรัน agent หลายตัวพร้อมกัน",
+    "summary": "สร้าง worktree + เปิด agent ด้วยบรรทัดเดียว wt merge ปิดงานและ cleanup ให้ แต่ conflict ของ logic ยังต้องดูเอง",
+    "category": "Rust CLI",
+    "source": "GitHub: max-sixty/worktrunk",
+    "date": "2026-10-06",
+    "url": "https://github.com/max-sixty/worktrunk"
+  },
+  {
+    "id": "2026-10-04-codegraph",
+    "title": "CodeGraph + ให้ agent ถาม graph แทนการ grep ทั้ง repo",
+    "summary": "index โค้ดครั้งเดียว เก็บใน SQLite บนเครื่องคุณ ลด tool call ตอนสำรวจโค้ด แต่ context อาจอ้วนขึ้น",
+    "category": "MCP",
+    "source": "GitHub: colbymchenry/codegraph",
+    "date": "2026-10-04",
+    "url": "https://github.com/colbymchenry/codegraph"
+  },
+  {
+    "id": "2026-10-04-revdiff",
+    "title": "revdiff: รีวิวโค้ด agent ทีละบรรทัด ไม่ต้องพิมพ์อธิบายตำแหน่งอีก",
+    "summary": "คอมเมนต์ตรงบรรทัดใน terminal แล้วส่งกลับ agent อัตโนมัติ ใช้ได้กับ Claude Code, Codex, OpenCode ติดตั้งผ่าน brew",
+    "category": "Terminal TUI",
+    "source": "GitHub: umputun/revdiff",
+    "date": "2026-10-04",
+    "url": "https://github.com/umputun/revdiff"
+  },
+  {
+    "id": "2026-10-03-context-mode",
+    "title": "Context Mode: กัน output ขยะก่อนเข้า context",
+    "summary": "ลด context ได้สูงสุด ~98% (ตามที่รีโปรายงาน) จำ state ของ session ได้แม้หลัง compact",
+    "category": "no data",
+    "source": "GitHub: mksglu/context-mode",
+    "date": "2026-10-03",
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "id": "2026-06-25-kiro-spec-driven-ide",
+    "title": "Kiro · \"AI ที่วางแผนก่อนลงมือ\"",
+    "summary": "เปลี่ยน prompt ให้เป็น spec จริง — ไม่ใช่แค่ถามตอบ Hooks + Steering Files ทำให้ AI จำ conventions ของคุณได้ทุก session",
+    "category": "no data",
+    "date": "2026-06-25"
+  }
+]

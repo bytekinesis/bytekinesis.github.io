@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ByteKinesis | ข่าวเครื่องมือ AI สำหรับ coding agent รายวัน</title>
+  <meta name="description" content="ByteKinesis รีวิวเครื่องมือสำหรับ coding agent วันละตัว สรุปปัญหาที่แก้ วิธีทำงาน และข้อจำกัดที่ต้องรู้ พร้อมลิงก์ repo">
+  <meta property="og:title" content="ByteKinesis">
+  <meta property="og:description" content="รีวิวเครื่องมือสำหรับ coding agent วันละตัว พร้อมลิงก์ repo">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://bytekinesis.github.io/assets/og.png">
+  <meta name="theme-color" content="#0E0F13">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#news">ข้ามไปยังข่าว</a>
+
+  <header class="top">
+    <a class="wordmark" href="#top" aria-label="ByteKinesis กลับขึ้นบนสุด">
+      <img class="logo" src="assets/lockup-horizontal-volt-ink.svg" width="175" height="40" alt="">
+    </a>
+    <nav class="nav" aria-label="เมนูหลัก">
+      <a href="#news">ข่าวล่าสุด</a>
+      <a href="#follow" id="nav-follow" hidden>ติดตาม</a>
+    </nav>
+    <ul class="socials" id="header-socials" aria-label="โซเชียลมีเดีย" hidden></ul>
+  </header>
+
+  <main id="top">
+    <h1 class="sr-only">ByteKinesis ข่าวเครื่องมือสำหรับ coding agent</h1>
+
+    <div class="filters" id="filters" role="group" aria-label="กรองข่าวตามชนิดเครื่องมือ"></div>
+
+    <div id="news" tabindex="-1" aria-live="polite">
+      <p class="state" id="state">กำลังโหลดข่าว...</p>
+      <section class="lead" id="lead" hidden></section>
+      <section class="grid" id="grid" hidden aria-label="ข่าวก่อนหน้า"></section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-inner">
+      <div class="foot-brand">
+        <img src="assets/lockup-horizontal-volt-ink.svg" width="175" height="40" alt="ByteKinesis">
+        <p>รีวิวเครื่องมือสำหรับ coding agent วันละตัว ทุกข่าวมีลิงก์ไปที่ repo ต้นทาง</p>
+      </div>
+      <div class="foot-follow" id="follow" hidden>
+        <h2>ติดตามข่าวใหม่ทุกวัน</h2>
+        <ul class="socials socials-labeled" id="footer-socials"></ul>
+      </div>
+      <p class="foot-note"><a href="#top">กลับขึ้นบนสุด</a> · © 2026 ByteKinesis</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
